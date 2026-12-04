@@ -43,4 +43,4 @@
 
 <a href="https://github.com/nothin-gamer">GitHub</a> · <a href="https://cosmicexplorerr.duckdns.org">Website</a>
 
-<p align="center"><sub>nothin-gamer · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nothin-gamer">GitSkins</a></sub></p>
+<p align="center"><sub>nothin-gamer · utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nothin-gamer">GitSkins</a></sub></p>
